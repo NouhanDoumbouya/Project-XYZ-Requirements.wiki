@@ -1,4 +1,4 @@
-# **Requirements**: ###_**Library Management System**_
+# **Requirements**: _**Library Management System**_
 
 ## **Functional Requirements**
 • **FR01:** _### The system shall allow users to register and log in._
